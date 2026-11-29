@@ -3,7 +3,7 @@
   <img src="assets/header-light-8af0cbd0.svg" alt="Eudes Jr — Pharmacist learning electronics, automation, and programming with AI." width="100%">
 </picture>
 
-I hold a degree in Pharmacy and have been teaching myself electronics, microcontrollers, automation, and programming with AI. Everything I know in these fields came from reading, practicing, building, breaking, measuring, fixing, and documenting.
+I have a degree in Pharmacy and have been teaching myself electronics, microcontrollers, automation, and AI-assisted programming. Everything I know about these fields comes from reading, practicing, creating, building, breaking things, measuring, fixing, and documenting.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark-4b86f90e.svg">
