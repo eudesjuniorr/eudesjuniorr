@@ -19,14 +19,14 @@ THEMES = {
 
 # ---------- conteúdo ----------
 NAME = "Eudes Jr"
-SUB = "Pharmacist learning electronics, automation, and programming with AI."
+SUB = "Pharmacist learning electronics, automation, and AI-assisted programming."
 
 W = 64  # largura do cartão, em caracteres
 CARD = [
     ("title", "eudes@lab"),
     ("kv", "Education", "Pharmacy"),
     ("kv", "Mode", "Self-taught"),
-    ("kv", "Focus", "Electronics, automation, programming with AI"),
+    ("kv", "Focus", "Electronics, automation, AI-assisted programming"),
     ("kv", "Status", "Documenting my learning in public"),
     ("blank",),
     ("kv", "Workbench", "Arduino Uno, OLED SSD1306, DHT11, DS18B20"),
