@@ -24,7 +24,7 @@ Depois é só fazer commit de `README.md` e `assets/`.
 
 | O quê | Onde |
 |---|---|
-| Nome, etiqueta e subtítulo do cabeçalho | `TAG`, `NAME`, `SUB` em `gen.py` |
+| Nome e subtítulo do cabeçalho | `NAME`, `SUB` em `gen.py` |
 | Campos do card | lista `CARD` em `gen.py` (`W` = largura em caracteres) |
 | Cores dos temas | `THEMES` em `gen.py` |
 | Tamanho, velocidade e nº de quadros do buraco negro | `ART` em `gen.py` |

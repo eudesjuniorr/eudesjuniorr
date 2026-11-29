@@ -18,7 +18,6 @@ THEMES = {
 }
 
 # ---------- conteúdo ----------
-TAG = "EUDES JR — LAB"
 NAME = "Eudes Jr"
 SUB = "Pharmacist learning electronics, automation, and programming with AI."
 
@@ -45,7 +44,7 @@ CARD = [
 ]
 
 # ---------- fonte ----------
-all_text = TAG + NAME + SUB + "".join("".join(r[1:]) for r in CARD) + ".:-─@ "
+all_text = NAME + SUB + "".join("".join(r[1:]) for r in CARD) + ".:-─@ "
 chars = set(all_text) | set(map(chr, range(32, 127)))
 
 def font_b64(fname):
@@ -63,26 +62,24 @@ FAMILY = "'JBM', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas
 
 # ---------- cabeçalho ----------
 def header(c):
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-label="Eudes Jr — {escape(SUB)}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="132" viewBox="0 0 1000 132" role="img" aria-label="Eudes Jr — {escape(SUB)}">
   <style>{FONT_CSS}
     text {{ font-family: {FAMILY}; }}
-    .tag  {{ font-size: 12px; font-weight: 400; fill: {c['muted']}; letter-spacing: 3px; }}
     .name {{ font-size: 44px; font-weight: 700; fill: {c['text']}; letter-spacing: -1px; }}
     .sub  {{ font-size: 15px; font-weight: 400; fill: {c['muted']}; }}
     .led  {{ animation: blink 2s steps(1) infinite; }}
     @keyframes blink {{ 0%,100% {{ opacity: 1; }} 50% {{ opacity: .15; }} }}
   </style>
-  <text class="tag" x="3" y="26">{escape(TAG)}</text>
-  <text class="name" x="0" y="78">{escape(NAME)}</text>
-  <text class="sub" x="3" y="108">{escape(SUB)}</text>
+  <text class="name" x="0" y="42">{escape(NAME)}</text>
+  <text class="sub" x="3" y="72">{escape(SUB)}</text>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6 144 H966" stroke="{c['line']}" stroke-width="1.5"/>
-    <path d="M6 144 H100 L114 130 H220 L234 144 H256" stroke="{c['accent']}" stroke-width="2"/>
+    <path d="M6 108 H966" stroke="{c['line']}" stroke-width="1.5"/>
+    <path d="M6 108 H100 L114 94 H220 L234 108 H256" stroke="{c['accent']}" stroke-width="2"/>
   </g>
-  <circle cx="6" cy="144" r="3" fill="{c['accent']}"/>
-  <circle cx="256" cy="144" r="3" fill="{c['accent']}"/>
-  <circle cx="977" cy="144" r="6" fill="none" stroke="{c['line']}" stroke-width="1.5"/>
-  <circle class="led" cx="977" cy="144" r="3.5" fill="{c['accent']}"/>
+  <circle cx="6" cy="108" r="3" fill="{c['accent']}"/>
+  <circle cx="256" cy="108" r="3" fill="{c['accent']}"/>
+  <circle cx="977" cy="108" r="6" fill="none" stroke="{c['line']}" stroke-width="1.5"/>
+  <circle class="led" cx="977" cy="108" r="3.5" fill="{c['accent']}"/>
 </svg>
 """
 
